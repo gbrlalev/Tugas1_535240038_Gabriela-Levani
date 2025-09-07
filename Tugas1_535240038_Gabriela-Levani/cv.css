@@ -1,0 +1,49 @@
+body {
+    font-family: "Verdana", sans-serif;
+    background: #fff0f6;
+    color: black;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-bottom: 15px;
+}
+
+header {
+    text-align: center;
+    background: #ff99cc;
+    color: white;
+    padding: 30px 20px;
+    }
+
+header p {
+    color: white;
+}
+
+.cv {
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    margin-bottom: 30px;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #cc2e72;
+    padding-left: 10px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+    font-size: 1.5rem;
+    }
+}
